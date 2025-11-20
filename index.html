@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Varatharajan R - Portfolio</title>
+    <style>
+        :root {
+            --bg: #0f0f17;
+            --card: #1a1a27;
+            --accent: #4a6cff;
+            --text: #e4e4e4;
+        }
+
+        body {
+            font-family: "Poppins", sans-serif;
+            margin: 0;
+            background: var(--bg);
+            color: var(--text);
+            overflow-x: hidden;
+        }
+
+        header {
+            text-align: center;
+            padding: 70px 20px;
+            animation: fadeIn 1.5s ease-in-out;
+        }
+
+        header h1 {
+            font-size: 3em;
+            margin: 0;
+        }
+
+        header p {
+            opacity: 0.8;
+            margin-top: 10px;
+        }
+
+        .section {
+            max-width: 900px;
+            margin: 40px auto;
+            background: var(--card);
+            padding: 25px 30px;
+            border-radius: 16px;
+            backdrop-filter: blur(5px);
+            box-shadow: 0 0 20px rgba(0,0,0,0.3);
+            animation: slideUp 0.8s ease;
+        }
+
+        h2 {
+            color: var(--accent);
+            margin-bottom: 15px;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        ul li {
+            padding: 10px 0;
+            border-bottom: 1px solid #333;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 15px;
+            background: var(--accent);
+            color: white;
+            padding: 12px 20px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            transform: scale(1.08);
+            box-shadow: 0 0 10px var(--accent);
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            background: #111;
+        }
+
+        .email-link {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        .email-link:hover {
+            text-decoration: underline;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes slideUp {
+            from { transform: translateY(40px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        @media (max-width: 600px) {
+            header h1 { font-size: 2.2em; }
+            .section { padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div style="display: flex; justify-content: center; align-items: center; gap: 30px; flex-wrap: wrap;">
+            <div>
+                <h1>Varatharajan R</h1>
+                <p>BCA Graduate • Frontend Learner • AI Prompt Specialist</p>
+            </div>
+            <img src="profile.jpg" alt="Profile Photo" style="width:160px; height:160px; object-fit: cover; border-radius: 50%; border: 3px solid var(--accent); box-shadow: 0 0 15px rgba(0,0,0,0.5);" />
+        </div>
+    </header>
+
+    <div class="section">
+        <h2>About Me</h2>
+        <p>Hello! I'm Varatharajan R, passionate about technology, creative design, and using AI tools effectively. I’m currently learning frontend development and improving my AI prompting skills.</p>
+    </div>
+
+    <div class="section">
+        <h2>Education</h2>
+        <ul>
+            <li><strong>Degree:</strong> BCA (Bachelor of Computer Applications)</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>Technical Skills</h2>
+        <ul>
+            <li>Basic Excel</li>
+            <li>Frontend: HTML, CSS, JavaScript</li>
+            <li>AI Prompt Engineering</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>Soft Skills</h2>
+        <ul>
+            <li>Communication</li>
+            <li>Teamwork</li>
+            <li>Problem-solving</li>
+            <li>Time Management</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>Interactive Demo</h2>
+        <p>Click the button for a friendly message:</p>
+        <div class="btn" onclick="showMessage()">Click Me</div>
+        <p id="message" style="margin-top: 15px; font-weight: bold;"></p>
+    </div>
+
+    <footer>
+        <p>Contact:<br><a class="email-link" href="mailto:vvaratha349@gmail.com">vvaratha349@gmail.com</a><br><a class="email-link" href="https://www.linkedin.com/in/your-linkedin-id" target="_blank">My LinkedIn Profile</a><br> <a class="email-link" href="mailto:vvaratha349@gmail.com">vvaratha349@gmail.com</a></p>
+    </footer>
+
+    <script>
+        function showMessage() {
+            const msg = document.getElementById("message");
+            msg.innerText = "Thanks for checking my portfolio!";
+            msg.style.color = "var(--accent)";
+            msg.style.transition = "0.3s";
+        }
+    </script>
+
+</body>
+</html>
